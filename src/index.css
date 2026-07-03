@@ -1,0 +1,16 @@
+body{
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#root{
+  width: 900px;
+  padding: 20px 10px;
+  background-color: pink;
+  text-align: center;
+  font-size: 15px;
+}

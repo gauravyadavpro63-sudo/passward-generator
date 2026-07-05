@@ -26,10 +26,10 @@ function Passward_generator(){
 
 useEffect(()=>{
   Passward();
-},[length])
+},[length,numcheck,symcheck])
   return(
     <>
-    <h1>Passward is :{passward}</h1>
+    <h1>Passward is :{passward}</h1> 
     <div>
     <input type="range" min={5} max={50} value={length} onChange={(event)=>setlength(event.target.value)}/>
     <label>length is :{length}</label>
